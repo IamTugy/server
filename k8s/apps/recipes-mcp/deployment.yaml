@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: mcp
-          image: tugy/recipes-mcp:sha-2e81263
+          image: tugy/recipes-mcp:sha-f5d36c3
           imagePullPolicy: Always
           ports:
             - containerPort: 3000
