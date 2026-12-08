@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: portfolio
-          image: tugy/adifinki-portfolio:sha-84fdbf3
+          image: tugy/adifinki-portfolio:sha-e15712e
           ports:
             - containerPort: 8002
           env:
