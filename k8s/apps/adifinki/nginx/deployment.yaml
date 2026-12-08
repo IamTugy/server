@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: nginx
-          image: tugy/adifinki-nginx:sha-dcb984d
+          image: tugy/adifinki-nginx:sha-84fdbf3
           ports:
             - containerPort: 80
           resources:

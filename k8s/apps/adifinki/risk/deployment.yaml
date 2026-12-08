@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: risk
-          image: tugy/adifinki-risk:sha-dcb984d
+          image: tugy/adifinki-risk:sha-84fdbf3
           ports:
             - containerPort: 8003
           env:
