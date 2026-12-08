@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: market-data
-          image: tugy/adifinki-market-data:sha-95a6de5
+          image: tugy/adifinki-market-data:sha-cdb2a54
           ports:
             - containerPort: 8001
           env:
