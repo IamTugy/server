@@ -21,6 +21,15 @@ spec:
           env:
             - name: REDIS_URL
               value: redis://redis:6379
+            # Tiingo key for US daily prices. Optional: without the secret
+            # market-data uses Yahoo only. Create it with:
+            #   kubectl -n adifinki create secret generic tiingo --from-literal=TIINGO_API_KEY=<token>
+            - name: TIINGO_API_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: tiingo
+                  key: TIINGO_API_KEY
+                  optional: true
           resources:
             requests:
               cpu: 50m
