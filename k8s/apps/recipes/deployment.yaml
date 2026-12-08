@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: web
-          image: tugy/recipes:sha-d97bfc5
+          image: tugy/recipes:sha-82de594
           imagePullPolicy: Always
           ports:
             - containerPort: 80
